@@ -1,5 +1,6 @@
 {
   "ROBOCO": [
+    "e19f496ad78624c3f48dedadc25a80b4",
     "c7ec2e4d6744c86513e0e122d39caa65",
     "9bab61db0733b2f287089a301ca019d4",
     "09d61a142e1020ad195e7a30c988fb50",
@@ -8,10 +9,10 @@
     "88c935a09ffd290535de9d9fe0a57648",
     "78ca8b3bda253633bdc2c50cdc5e66e4",
     "0ab93187c0b26814ceaba695cd1cc4eb",
-    "6e70d7e4801ce90364b9238ee04cebf6",
-    "9f65a99903477bddef040f3e8bd74f1f"
+    "6e70d7e4801ce90364b9238ee04cebf6"
   ],
   "GeekNews": [
+    "de1dbb85eb5324e288415da570e1abcf",
     "e68a50555a2c2696aefaa7bbb1a30d6f",
     "22a19c5ff36319968ff4e32e719765e0",
     "4dc541515a097fcf687d1372b4ebd377",
@@ -20,8 +21,7 @@
     "44e1807ab91da74031c3ca5a2e359b2e",
     "b3379184bf50e8d99998f787e8567366",
     "90d6927f166105a9952b37cbbeb3a7aa",
-    "d0deaa8cb7aa78c60d0273ae123bcaa6",
-    "cb2df838aa839325d1c64810e91fbdc8"
+    "d0deaa8cb7aa78c60d0273ae123bcaa6"
   ],
-  "last_check_time": "2026-12-11T12:45:43.033764"
+  "last_check_time": "2026-12-12T12:56:12.144128"
 }
